@@ -1,0 +1,5 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"CRUD de posts","Crear post correctamente","SUCCESS","2026-03-29T11:23:37.9951673-05:00[America/Bogota]","0.0","2.75"
+"CRUD de posts","Consultar post creado","SUCCESS","2026-03-29T11:23:40.7901145-05:00[America/Bogota]","0.0","1.15"
+"CRUD de posts","Actualizar post","SUCCESS","2026-03-29T11:23:41.9687996-05:00[America/Bogota]","0.0","0.56"
+"CRUD de posts","Eliminar post","SUCCESS","2026-03-29T11:23:42.5454736-05:00[America/Bogota]","0.0","0.36"
